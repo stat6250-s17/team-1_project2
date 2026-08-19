@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T00:22:00Z",
+  "_captured_run_id": "r_375125380f6f400a80030d522bc2acfb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote country_analytic_file (7 rows, 34 columns).",
+    "NOTE: PROC GLM data=country_analytic_file",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

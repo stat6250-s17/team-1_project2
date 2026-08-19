@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-19T00:24:00Z",
+  "_captured_run_id": "r_ad0f91ce921f4980878351f52039104f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote country_analytic_file (7 rows, 34 columns).",
+    "NOTE: PROC REG data=country_analytic_file"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

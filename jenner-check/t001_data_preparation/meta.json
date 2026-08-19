@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT6250-02_s17-team-1_project2_data_preparation.sas",
+  "source_blob_sha": "ee8ae4e60ee539fc591557c7bab330933af390b8",
+  "source_commit": "c13c008dfa6418c69299285fc8ecd8995121a292",
+  "notes": "Builds country_analytic_file from Rank2015/Rank2016/countries via nodupkey sort + two-stream retain merge + final merge, matching the original pipeline; proc http wire-fetch of the three xlsx files replaced with inline DATALINES sampling 7 countries common to all three public World Happiness Report / Ecological Footprint datasets, same column names/types as the originals."
+}

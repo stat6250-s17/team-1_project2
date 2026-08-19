@@ -1,0 +1,11 @@
+
+    Country  Rank_change_2015_to_2016
+-----------  ------------------------
+Japan                               7
+Brazil                              1
+Canada                              1
+Switzerland                         1
+Australia                          -1
+
+... 2 more observations (showing 5 of 7)
+
