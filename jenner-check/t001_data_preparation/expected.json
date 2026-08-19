@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T00:16:00Z",
+  "_captured_run_id": "r_0c9b7cdcbc114d7ab42da0ff90fecf60",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Rank2015_raw (7 rows, 11 columns).",
+    "NOTE: Wrote countries_raw (7 rows, 21 columns).",
+    "NOTE: Wrote Rank2016_raw_with_yoy_change (7 rows, 15 columns).",
+    "NOTE: Wrote country_analytic_file (7 rows, 34 columns).",
+    "NOTE: Wrote country_analytic_file_sorted_RL (7 rows, 34 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

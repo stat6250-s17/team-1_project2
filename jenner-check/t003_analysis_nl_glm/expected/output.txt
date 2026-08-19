@@ -1,0 +1,39 @@
+          The GLM Procedure          
+
+Number of Observations Read         7
+Number of Observations Used         7
+
+                            The GLM Procedure                             
+              Dependent Variable: total_ecological_footprint              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3        16.34320      5.44773      1.85    0.3134
+Error                   3         8.84849      2.94950                    
+Corrected Total         6        25.19169                                 
+
+R-Square  Coeff Var  Root MSE  Total_Ecological_Footprint Mean
+--------  ---------  --------  -------------------------------
+0.648754   28.10161  1.717410                         6.111429
+
+Source                    DF  Type I SS  Mean Square   F Value    Pr > F
+------------------  --------  ---------  -----------  --------  --------
+HDI                        1   13.02782     13.02782      4.42    0.1264
+GDP_per_Capita             1    1.36089      1.36089      0.46    0.5457
+HDI:GDP_per_Capita         1    1.95449      1.95449      0.66    0.4752
+
+Source                    DF  Type III SS  Mean Square   F Value    Pr > F
+------------------  --------  -----------  -----------  --------  --------
+HDI                        1      6.82053      6.82053      2.31    0.2257
+GDP_per_Capita             1      2.16448      2.16448      0.73    0.4546
+HDI:GDP_per_Capita         1      1.95449      1.95449      0.66    0.4752
+
+                       Parameter Estimates                       
+
+Parameter            Estimate  Standard Error   t Value  Pr > |t|
+------------------  ---------  --------------  --------  --------
+Intercept           -22.25323        19.31281     -1.15    0.3327
+HDI                  38.04563        25.01898      1.52    0.2257
+GDP_per_Capita       -0.00091         0.00106     -0.86    0.4546
+HDI:gdp_per_capita    0.00089         0.00110      0.81    0.4752
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_nl_glm",
+  "source_file": "STAT6250-02_s17-team-1_project2_data_analysis_by_NL.sas",
+  "source_blob_sha": "57f1790dd3a406be9b355e90cde2496678e1e8b5",
+  "source_commit": "c13c008dfa6418c69299285fc8ecd8995121a292",
+  "notes": "NL's PROC GLM regression model (Total_Ecological_Footprint = HDI + GDP_per_Capita + HDI*GDP_per_Capita interaction), unmodified from the source file. Prepended the same inline sample-data setup as t001/t002 so the bundle is self-contained."
+}

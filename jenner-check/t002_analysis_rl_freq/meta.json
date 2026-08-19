@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_rl_freq",
+  "source_file": "STAT6250-02_s17-team-1_project2_data_analysis_by_RL.sas",
+  "source_blob_sha": "8c5059a41dec711080c35e45c7568b8977d8652d",
+  "source_commit": "c13c008dfa6418c69299285fc8ecd8995121a292",
+  "notes": "RL's PROC FREQ (Population*Trust) research question, exercising Population_bins./Trust_bins. custom formats. Prepended the same inline sample-data setup as t001 so the bundle is self-contained; PROC FREQ statement itself is unmodified from the source file."
+}

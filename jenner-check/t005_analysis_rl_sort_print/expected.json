@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T00:26:00Z",
+  "_captured_run_id": "r_8fc5613d77eb48ff972468fe0e2c7f18",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote country_analytic_file_sorted_RL (7 rows, 34 columns).",
+    "NOTE: PROC PRINT data=country_analytic_file_sorted_RL",
+    "NOTE: PROC PRINT completed: 5 observations printed, 1 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

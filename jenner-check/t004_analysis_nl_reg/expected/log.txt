@@ -1,0 +1,79 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT Urban_Land_bins defined (3 ranges).
+NOTE: FORMAT Happiness_Score_bins defined (6 ranges).
+NOTE: FORMAT Population_bins defined (4 ranges).
+NOTE: FORMAT Trust_bins defined (5 ranges).
+NOTE: DATA Rank2015_raw
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote Rank2015_raw (7 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Rank2016_raw
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote Rank2016_raw (7 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA countries_raw
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote countries_raw (7 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Rank2015_raw
+
+NOTE: Read 7 rows from Rank2015_raw.
+NOTE: Wrote Rank2015_raw_sorted (7 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=Rank2016_raw
+
+NOTE: Read 7 rows from Rank2016_raw.
+NOTE: Wrote Rank2016_raw_sorted (7 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=countries_raw
+
+NOTE: Read 7 rows from countries_raw.
+NOTE: Wrote countries_raw_sorted (7 rows, 21 columns).
+NOTE: PROC SORT statement used.
+NOTE: Stream 1 processed 1 rows, max BY-group size: 0 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 0 (O(1) memory verified)
+NOTE: DATA Rank2016_raw_with_yoy_change
+
+
+NOTE: Read 7 rows from Rank2015_raw_sorted.
+NOTE: Read 7 rows from Rank2016_raw_sorted.
+NOTE: Wrote Rank2016_raw_with_yoy_change (7 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA country_analytic_file
+
+NOTE: Stream 1 processed 7 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 7 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote country_analytic_file (7 rows, 34 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=country_analytic_file
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
